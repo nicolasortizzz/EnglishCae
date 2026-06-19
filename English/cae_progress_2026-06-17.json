@@ -1,0 +1,110 @@
+{
+  "startDate": "2026-06-16",
+  "currentBlock": 1,
+  "streakDays": 2,
+  "lastActiveDate": "2026-06-17",
+  "totalExercisesDone": 125,
+  "blocks": {
+    "1": {
+      "status": "in_progress",
+      "topics": {
+        "tense-review": {
+          "status": "in_progress",
+          "bestScore": 56,
+          "attempts": 2,
+          "lastAttempt": "2026-06-17T02:01:55.163Z",
+          "lastScore": 56
+        },
+        "perfect-continuous": {
+          "status": "in_progress",
+          "bestScore": 73,
+          "attempts": 2,
+          "lastAttempt": "2026-06-17T13:57:27.684Z",
+          "lastScore": 73
+        },
+        "modal-verbs": {
+          "status": "in_progress",
+          "bestScore": 53,
+          "attempts": 1,
+          "lastAttempt": "2026-06-17T14:15:13.480Z",
+          "lastScore": 53
+        },
+        "passive-voice": {
+          "status": "in_progress",
+          "bestScore": 47,
+          "attempts": 1,
+          "lastAttempt": "2026-06-17T22:22:14.456Z",
+          "lastScore": 47
+        },
+        "reported-speech": {
+          "status": "in_progress",
+          "bestScore": 40,
+          "attempts": 1,
+          "lastAttempt": "2026-06-17T22:50:56.844Z",
+          "lastScore": 40
+        }
+      }
+    }
+  },
+  "exerciseHistory": [
+    {
+      "date": "2026-06-17T00:48:51.240Z",
+      "block": "1",
+      "topic": "tense-review",
+      "score": 12,
+      "total": 25,
+      "percentage": 48
+    },
+    {
+      "date": "2026-06-17T01:01:25.992Z",
+      "block": "1",
+      "topic": "perfect-continuous",
+      "score": 6,
+      "total": 15,
+      "percentage": 40
+    },
+    {
+      "date": "2026-06-17T02:01:55.163Z",
+      "block": "1",
+      "topic": "tense-review",
+      "score": 14,
+      "total": 25,
+      "percentage": 56
+    },
+    {
+      "date": "2026-06-17T13:57:27.684Z",
+      "block": "1",
+      "topic": "perfect-continuous",
+      "score": 11,
+      "total": 15,
+      "percentage": 73
+    },
+    {
+      "date": "2026-06-17T14:15:13.480Z",
+      "block": "1",
+      "topic": "modal-verbs",
+      "score": 8,
+      "total": 15,
+      "percentage": 53
+    },
+    {
+      "date": "2026-06-17T22:22:14.456Z",
+      "block": "1",
+      "topic": "passive-voice",
+      "score": 7,
+      "total": 15,
+      "percentage": 47
+    },
+    {
+      "date": "2026-06-17T22:50:56.844Z",
+      "block": "1",
+      "topic": "reported-speech",
+      "score": 6,
+      "total": 15,
+      "percentage": 40
+    }
+  ],
+  "settings": {
+    "dailyGoalMinutes": 120
+  }
+}

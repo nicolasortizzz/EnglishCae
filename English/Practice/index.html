@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Cambridge C1 Advanced (CAE) exam preparation tool with progress tracking, grammar exercises, and vocabulary practice.">
+  <title>Cambridge C1 Advanced — Exam Prep</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="app-logo" onclick="App.navigate('dashboard')">
+        <div class="logo-icon">C1</div>
+        <div class="logo-text">
+          CAE Prep
+          <span>Cambridge Advanced</span>
+        </div>
+      </div>
+      <div class="header-stats" id="header-stats">
+        <!-- Populated by JS -->
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- Populated by JS router -->
+    </main>
+
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modal-overlay"></div>
+
+  <!-- Scripts: Data first, then engine, then app -->
+  <script src="js/storage.js"></script>
+
+  <!-- One-time progress seed from exported JSON -->
+  <script>
+  (function() {
+    if (localStorage.getItem('cae_prep_data')) return; // already have data
+    const seed = {
+      "startDate": "2026-06-16",
+      "currentBlock": 1,
+      "streakDays": 2,
+      "lastActiveDate": "2026-06-17",
+      "totalExercisesDone": 125,
+      "blocks": {
+        "1": {
+          "status": "in_progress",
+          "topics": {
+            "tense-review":       { "status": "in_progress", "bestScore": 56, "attempts": 2, "lastAttempt": "2026-06-17T02:01:55.163Z", "lastScore": 56 },
+            "perfect-continuous": { "status": "in_progress", "bestScore": 73, "attempts": 2, "lastAttempt": "2026-06-17T13:57:27.684Z", "lastScore": 73 },
+            "modal-verbs":        { "status": "in_progress", "bestScore": 53, "attempts": 1, "lastAttempt": "2026-06-17T14:15:13.480Z", "lastScore": 53 },
+            "passive-voice":      { "status": "in_progress", "bestScore": 47, "attempts": 1, "lastAttempt": "2026-06-17T22:22:14.456Z", "lastScore": 47 },
+            "reported-speech":    { "status": "in_progress", "bestScore": 40, "attempts": 1, "lastAttempt": "2026-06-17T22:50:56.844Z", "lastScore": 40 }
+          }
+        }
+      },
+      "exerciseHistory": [
+        {"date":"2026-06-17T00:48:51.240Z","block":"1","topic":"tense-review","score":12,"total":25,"percentage":48},
+        {"date":"2026-06-17T01:01:25.992Z","block":"1","topic":"perfect-continuous","score":6,"total":15,"percentage":40},
+        {"date":"2026-06-17T02:01:55.163Z","block":"1","topic":"tense-review","score":14,"total":25,"percentage":56},
+        {"date":"2026-06-17T13:57:27.684Z","block":"1","topic":"perfect-continuous","score":11,"total":15,"percentage":73},
+        {"date":"2026-06-17T14:15:13.480Z","block":"1","topic":"modal-verbs","score":8,"total":15,"percentage":53},
+        {"date":"2026-06-17T22:22:14.456Z","block":"1","topic":"passive-voice","score":7,"total":15,"percentage":47},
+        {"date":"2026-06-17T22:50:56.844Z","block":"1","topic":"reported-speech","score":6,"total":15,"percentage":40}
+      ],
+      "settings": {"dailyGoalMinutes": 120}
+    };
+    localStorage.setItem('cae_prep_data', JSON.stringify(seed));
+    console.log('✅ Progress seed loaded (125 exercises, streak: 2)');
+  })();
+  </script>
+
+  <script src="js/data/block1.js"></script>
+  <script src="js/data/block2.js"></script>
+  <script src="js/data/block3.js"></script>
+  <script src="js/data/block4.js"></script>
+  <script src="js/data/block5.js"></script>
+  <script src="js/data/block6.js"></script>
+  <script src="js/data/grammar-reference.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
